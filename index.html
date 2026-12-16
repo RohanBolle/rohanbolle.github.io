@@ -12,25 +12,15 @@
 <style>
   /* Layout idea: a single 700px column, sticky text nav on top, one section visible at a time, routed by hash. */
   :root {
-    --bg: #fbfbf9;
-    --ink: #1c2024;
-    --muted: #5d656e;
-    --rule: #dfe1e3;
-    --accent: #1f4e79;
-    --tint: #eef2f6;
+    --bg: #14181c;
+    --ink: #e8eaec;
+    --muted: #9aa3ac;
+    --rule: #2a3138;
+    --accent: #8db8e6;
+    --tint: #1c232a;
     --display: "Newsreader", Georgia, "Times New Roman", serif;
     --body: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
-    color-scheme: light;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) {
-      --bg: #14181c; --ink: #e8eaec; --muted: #9aa3ac; --rule: #2a3138;
-      --accent: #8db8e6; --tint: #1c232a; color-scheme: dark;
-    }
-  }
-  :root[data-theme="dark"] {
-    --bg: #14181c; --ink: #e8eaec; --muted: #9aa3ac; --rule: #2a3138;
-    --accent: #8db8e6; --tint: #1c232a; color-scheme: dark;
+    color-scheme: dark;
   }
 
   *, *::before, *::after { box-sizing: border-box; }
